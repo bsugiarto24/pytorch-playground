@@ -1,0 +1,18 @@
+Expected dataset shape:
+
+data/
+  train/
+    chicken/
+      chicken_001.jpg
+    not_chicken/
+      non_chicken_001.jpg
+  val/
+    chicken/
+      chicken_101.jpg
+    not_chicken/
+      non_chicken_101.jpg
+
+Folder names are part of the label contract:
+- chicken means label 1
+- not_chicken means label 0
+
